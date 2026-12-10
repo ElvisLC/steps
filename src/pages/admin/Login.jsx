@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { useNavigate, useLocation, Link } from 'react-router-dom'
 import { useAuth } from '../../stores/auth'
+import Logo from '../../components/Logo'
 import toast from 'react-hot-toast'
 
 export default function Login() {
@@ -32,7 +33,7 @@ export default function Login() {
       <div className="w-full max-w-sm">
         <div className="text-center mb-8">
           <Link to="/" className="inline-flex items-center gap-2">
-            <span className="w-9 h-9 bg-volt text-black font-display flex items-center justify-center text-xl leading-none">S</span>
+            <Logo className="w-10 h-10" />
             <span className="font-display text-2xl tracking-wide">STEPS</span>
           </Link>
           <p className="text-xs uppercase tracking-[0.3em] text-muted mt-2">Panel de administración</p>

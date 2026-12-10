@@ -5,6 +5,7 @@ import { BRAND, waLink } from '../config'
 import { useCart } from '../stores/cart'
 import CartDrawer from './CartDrawer'
 import WhatsAppFloat from './WhatsAppFloat'
+import Logo from './Logo'
 
 const navItems = [
   { to: '/', label: 'Inicio' },
@@ -21,10 +22,7 @@ function Navbar() {
     <header className="sticky top-0 z-40 bg-bg/85 backdrop-blur-md border-b border-line">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
         <Link to="/" className="flex items-center gap-2 group" aria-label="Steps CCS — inicio">
-          <span className="w-8 h-8 bg-volt text-black font-display flex items-center justify-center text-lg leading-none">
-            S
-          </span>
-          <span className="font-display text-2xl tracking-wide leading-none">STEPS</span>
+          <Logo className="w-10 h-10" />
         </Link>
 
         <nav className="hidden md:flex items-center gap-8" aria-label="Principal">
@@ -116,9 +114,7 @@ function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 py-12 grid gap-10 md:grid-cols-3">
         <div>
           <div className="flex items-center gap-2 mb-4">
-            <span className="w-7 h-7 bg-volt text-black font-display flex items-center justify-center text-base leading-none">
-              S
-            </span>
+            <Logo className="w-8 h-8" />
             <span className="font-display text-xl tracking-wide">STEPS</span>
           </div>
           <p className="text-sm text-muted max-w-xs">

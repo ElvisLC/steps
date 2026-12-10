@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { NavLink, Outlet, Link, useNavigate } from 'react-router-dom'
 import { LayoutDashboard, Package, Tags, Boxes, ReceiptText, LogOut, Menu, X, Store } from 'lucide-react'
 import { useAuth } from '../../stores/auth'
+import Logo from '../../components/Logo'
 
 const items = [
   { to: '/admin', label: 'Dashboard', icon: LayoutDashboard, end: true },
@@ -61,9 +62,7 @@ export default function AdminLayout() {
       <aside className="hidden lg:flex fixed left-0 top-0 bottom-0 w-64 flex-col border-r border-line bg-surface">
         <div className="p-5 border-b border-line">
           <Link to="/admin" className="flex items-center gap-2">
-            <span className="w-7 h-7 bg-volt text-black font-display flex items-center justify-center text-base leading-none">
-              S
-            </span>
+            <Logo className="w-8 h-8" />
             <span className="font-display text-lg tracking-wide">STEPS</span>
             <span className="text-[10px] uppercase tracking-widest text-muted">· Admin</span>
           </Link>
@@ -77,7 +76,7 @@ export default function AdminLayout() {
       {/* Header móvil */}
       <header className="lg:hidden sticky top-0 z-30 bg-bg/90 backdrop-blur border-b border-line px-4 py-3 flex items-center justify-between">
         <Link to="/admin" className="flex items-center gap-2">
-          <span className="w-6 h-6 bg-volt text-black font-display flex items-center justify-center text-sm leading-none">S</span>
+          <Logo className="w-7 h-7" />
           <span className="font-display text-base tracking-wide">STEPS · Admin</span>
         </Link>
         <button
