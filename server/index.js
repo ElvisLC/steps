@@ -308,7 +308,8 @@ app.use((err, _req, res, _next) => {
 const distDir = path.join(__dirname, '..', 'dist')
 if (existsSync(distDir)) {
   app.use(express.static(distDir))
-  app.get('*', (_req, res) => res.sendFile(path.join(distDir, 'index.html')))
+  // Express 5: wildcard con nombre para servir el SPA en producción
+  app.get('*splat', (_req, res) => res.sendFile(path.join(distDir, 'index.html')))
 }
 
 app.listen(PORT, () => console.log(`✓ API Steps CCS en http://localhost:${PORT}`))
